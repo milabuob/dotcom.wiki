@@ -1,25 +1,15 @@
 # Welcome to the Diffuse Optical Tomography: Computational Models wiki!
-This free three-day workshop, funded by the [Experimental Psychology Society](https://eps.ac.uk), will take place on 23rd - 25th April 2025 at the [University of Birmingham](https://www.birmingham.ac.uk). It is organised by members of TMSMultiLab. All details will appear here. 
+Many thanks for registering your interest in the **Computational tools and models in diffuse optical tomography** which will be delivered on Monday 16th and Tuesday 17th of December 2024, at the University of Birmingham.
 
-Applications to attend the workshop are **Open Now!** Complete the following google form before 30th November, 2024:
+## Description
+The aim of this workshop is to cover the basics of light/tissue interaction as applied in Diffuse Optical Tomography and functional Near Infrared Spectroscopy. Specifically, we will concentrate on computational models of light propagation in tissue and explain the wide range of data-sciences as applied to parameter recovery and tomographic imaging. The workshop will also contain a set of hands-on activities to help attendees develop numerical modeling skills and parameter recovery algorithms.
 
-<!-- ### [Apply to attend the workshop](https://forms.gle/d1GCpQo4HwwqtoZKA) -->
-
-**Applications will close on the 30th November 2024 (23:59 GMT!)** We aim to inform everyone whether they have a place at the workshop by the 9th December 2024.
-
-## Aims
-1. Draft a paper: "The experimental psychology of transcranial magnetic stimulation: A consensus paper"
-2. Celebrate 40 years of brain stimulation research since [Barker et al. (11th May, 1985)](https://doi.org/10.1016/S0140-6736(85)92413-4)
-<!-- 
-3. Update attendees on current issues in the experimental psychology of TMS
-4. Train - & learn from - ECRs on fundamental human TMS research methods
--->
-## Target audience
+## Target audience (?)
 This workshop is targeted at the research leaders who will develop TMS research in experimental psychology over the next 40 years: current PhD students, research assistants, postdocs & new PIs, loosely: Early Career Researchers (ECRs). The organisers will reach out to prospective attendees to encourage participation from ECRs at the grass roots of TMS research. More senior researchers (eg, established lecturers & professors) will also be able to attend if there is space.
 
 The workshop is **limited to a maximum of 56 attendees**, including speakers & organisers. If more than 48 participants wish to attend, in accordance with our funders' criteria, we will prioritise those who are: a) EPS members, b) within the target audience, c) presenting a poster, d) from traditionally under-represented backgrounds or institutions, & e) who will attend the entire event. The application/registration form will allow you to volunteer this information to help us allocate places. Anonymised information about how we made any participant selection will be posted here.
 
-## Format
+## Format (?)
 The meeting follows a non-traditional format, loosely described as a [**hackathon**](https://en.wikipedia.org/wiki/Hackathon):
 * Before the meeting begins, a **3-hour TMS training session** will be provided. A maximum of 12 spaces will be prioritised to less experienced TMS users. The session will be video-recorded & published on youtube after the workshop.
 * There will be **four invited talks** on the history & experimental psychology of TMS, open science & reproducibility
@@ -30,27 +20,17 @@ The meeting follows a non-traditional format, loosely described as a [**hackatho
 
 To make this workshop a success, you are invited to contribute actively to the hackathons & the aims of the workshop as a whole. You can contribute by writing, editing, speaking, chairing discussions or feeding back at plenary sessions. Ideally, you will contribute in all these different ways at different times.
 
+<!--
 ## Hackathons
 For each hackathon session you will be grouped with 4-5 other attendees at a large table. You will have a facilitator to outline the aims of the session & provide guidance where needed.
 
 Each hackathon will last 60 minutes, during which you will receive a briefing (~5 minutes), review existing materials (~10 minutes), discuss the materials & decide what to revise &/or contribute (~15 minutes), & complete the main tasks of reaching consensus on & updating or writing materials (~20 minutes). In the final 5-10 minutes you will write briefing notes for the following group.
 
 Over the workshop you will take part in 8 hackathon sessions, one on each of four themes, across Day 1 (material generation) & Day 2 (writing). In total, attendees will make over 400 hours' contributions to the generation of guidance materials for TMS researchers.
+-->
 
-## Themes
-Three themes will be worked on, chosen to represent the principal ways in which Experimental Psychology may contribute to TMS research:
 
-**Experimental design**: What constraints apply to TMS experimental design, what are the trade-offs, pros, & cons of each? What is essential & what is desirable?
-
-**Analysis**: How should data from TMS experiments be analysed? What meta-data, pre-processing, summary, & group statistical analyses are appropriate? How can we incentivise fully-open sharing of data & code?
-
-**Reproducibility**: How can we enhance the reproducibility of TMS work within labs & between labs? What are the challenges? What does a cumulative, theory-driven science of TMS look like?
-
-A fourth theme will focus on **Implementation** - how can we best ensure that TMS methods improve, that guidance is implemented, that consensus is put into practice?
-
-Across all themes, we will focus on how TMS can best be used to answer questions in Experimental Psychology, in each of our experiments and over the next 40 years.
-
-## Preparation and reading
+## Preparation and reading (?)
 To achieve the aims of the workshop - to reach consensus on the experimental psychology of TMS & to draft a consensus paper - you should prepare so that you can 'hit the ground running' when you arrive. Please do as much of the following before you arrive. Get in touch if you do not have free access to the readings.
 
 **1. Background reading**:
@@ -72,14 +52,14 @@ We have chosen three very useful &/or popular apps to use for this workshop. Git
 To get the most from & contribute fully at the workshop, you will need:
 * A **laptop** or other portable device on which you can edit GitHub and Google documents
 * A **smartphone** to receive WhatsApp communications
-
+<!--
 ## Code of conduct
 We have adopted the code of conduct used by the [UK Sensorimotor24](https://www.uksensorimotor2024.co.uk/code-of-conduct-1) meeting in Cambridge 2024. The [code is reproduced here](https://github.com/TMSMultiLab/TMSMultiLab/wiki/CodeOfConduct).
 
 ## Venues
 A map of the workshop venues (Lecture theatre, Atrium, Hackathon spaces, Laboratory) will appear here when confirmed.
-
-## Draft programme
+-->
+## Draft programme (?)
 Apart from the days and the start and end times, the below details are likely to change, so please refresh your browser and only rely on the latest version here:
 
 |Day|Time|Activity|Location|
@@ -124,16 +104,22 @@ Apart from the days and the start and end times, the below details are likely to
 |Fri|14:50|END!|Lecture theatre|
 
 ## Location & travel
-The University of Birmingham has its own train station - [University](https://www.westmidlandsrailway.co.uk/stations/university-birmingham). Birmingham also has [buses](https://nxbus.co.uk/west-midlands) - number X21/X22 stops at University station. The workshop venue is a five-minute walk from the station at the [School of Sport, Exercise & Rehabilitation Sciences](https://www.birmingham.ac.uk/schools/sport-exercise) [address](https://www.birmingham.ac.uk/schools/sport-exercise/contact) Building Y14 on [this map](https://www.birmingham.ac.uk/documents/university/edgbaston-map-yellow-zone.pdf); [OpenStreetMap](https://www.openstreetmap.org/way/40545599); [GoogleMap](https://maps.app.goo.gl/oS1zYtFMZxey3C4g9).
+The workshop venue is a five-minute walk from the [University station](https://www.westmidlandsrailway.co.uk/stations/university-birmingham). It will take place in the Seminar room LG23 on the lower ground floor in the [School of Computer Science](https://www.birmingham.ac.uk/schools/computer-science) [address](https://www.birmingham.ac.uk/schools/computer-science/contact) Building Y9 on [this map](https://www.birmingham.ac.uk/documents/university/edgbaston-map-yellow-zone.pdf); [OpenStreetMap](https://www.openstreetmap.org/way/30852590); [GoogleMap](https://maps.app.goo.gl/dgvECAV14DmiskVH6).
+
+Birmingham also has [buses](https://nxbus.co.uk/west-midlands) - number X21/X22 stops at University station. 
+The workshop will take place in the Seminar room (LG23) on the lower ground floor of the School of Computer Science, Building Y9 in the attached map.
+
 
 ## Accommodation
-To make the most of the workshop and contribute fully you will need two nights accommodation in Birmingham. The on-campus accommodation locations are 15-20 minutes walk from the workshop venue: [Peter Scott House](https://maps.app.goo.gl/cHNaKPYqpq8Sc6Tt9); [Conference Park](https://maps.app.goo.gl/QzQFT61PLMhs7uHDA); [Edgbaston Park Hotel](https://maps.app.goo.gl/bezqJozirii5bEqP9). Birmingham has lots of other accommodation available for relatively low prices. The University is in Edgbaston. Nearby districts include Selly Oak & Harborne.
+To make the most of the workshop and contribute fully you will need two nights accommodation in Birmingham. The on-campus accommodation locations are 15-20 minutes walk from the workshop venue:  [Edgbaston Park Hotel](https://www.edgbastonparkhotel.com/) [(See in Google maps)](https://maps.app.goo.gl/bezqJozirii5bEqP9).
 
-We have negotiated at 12.5% discount for attendees staying at Peter Scott House (£83.50 for a single person per night). Details of how to book and the discount code will be posted here in mid-December.
+Birmingham has lots of other accommodation available for relatively low prices. The University is in Edgbaston. Nearby districts include Selly Oak & Harborne. 
+
+There are many hotels within city centre, which is a short 10 minute train ride to the university (University Station). [More options.](https://all.accor.com/hotel/5678/index.en.shtml?utm_campaign=seo+maps&utm_medium=seo+maps&utm_source=google+Maps)
+
 
 ## Costs & funding
-The workshop is free to attend. Lunch & non-alcoholic drinks will be provided during Days 2 & 3. You will need to pay for your own dinner & drinks at the social events on Days 1 & 2. (Budgets will be squeezed to provide additional drinks at the end of Days 1 & 2!)
+The workshop is free to attend. Lunch & non-alcoholic drinks will be provided during both days. You will need to pay for your own dinner & drinks at the social events (?). 
 
-The main workshop costs (invited speakers travel & accommodation, lunch & refreshments) are kindly being funded by the [Experimental Psychology Society](https://eps.ac.uk).
+The main workshop costs (invited speakers travel & accommodation, lunch & refreshments) are kindly being funded by the [Perception, Language, and Action Theme](https://www.birmingham.ac.uk/research/engineering-sciences/computer-science).
 
-If you are a [member of the EPS](https://eps.ac.uk/info-for-members), you can apply for a [Grindley Grant](https://eps.ac.uk/grindley-grant/) which should cover travel & accommodation costs of attending. ECRs are encouraged to join the EPS & apply for funding.
