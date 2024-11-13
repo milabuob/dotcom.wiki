@@ -9,16 +9,16 @@ This workshop is targeted at the researchers from a wide spectrum of experience 
 
 The workshop is currently **limited to a maximum of 20 attendees**, including speakers & organisers.
 
-## Format (?)
-The meeting follows a non-traditional format, loosely described as a [**hackathon**](https://en.wikipedia.org/wiki/Hackathon):
-* Before the meeting begins, a **3-hour TMS training session** will be provided. A maximum of 12 spaces will be prioritised to less experienced TMS users. The session will be video-recorded & published on youtube after the workshop.
-* There will be **four invited talks** on the history & experimental psychology of TMS, open science & reproducibility
-* The majority of time will be devoted to **workshop sessions**. Day 2: idea & resource generation; Day 3: paper writing
+## Format
+The meeting follows an almost traditional workshop format, that is a set of lectures and hands-on exercises.
+* Each lecture will provide the details/theory of the topic, which is then followed by some exercises to help you explore these in practice.
+* There will be a general talk on the applications of DOT/NIRS on Day 2
+* Attendees are encouraged to **flash-present** their scientific work in the format of 3 slides/3 minutes.
 * Workshops will be facilitated by the organisers & invited speakers
-* Attendees are encouraged to **present a poster** of their scientific work
-* There will be **social events** (dinner + drinks) on the evenings of Days 1 & 2
+* There will be a **social event** (dinner + drinks) on the evenings of Days 1
+* Lunch will be provided on both days
 
-To make this workshop a success, you are invited to contribute actively to the hackathons & the aims of the workshop as a whole. You can contribute by writing, editing, speaking, chairing discussions or feeding back at plenary sessions. Ideally, you will contribute in all these different ways at different times.
+To make this workshop a success, you are invited to contribute actively to the sessions & the aims of the workshop as a whole. Ideally, you will be comfortable to ask questions and contribute through out these 2 days.
 
 <!--
 ## Hackathons
@@ -78,12 +78,11 @@ A map of the workshop venues (Lecture theatre, Atrium, Hackathon spaces, Laborat
 | LUNCH  |                                                                                    |          |            |             |
 | 13:00  | Introduction to NIRFAST                                                            |          | 30 minutes | Lecture     |
 | 13:30  | Run examples to generate data using NIRFAST for simple models                      |          | 60 minutes | Hands-on    |
-|        | and do some quantitative evaluation: for example mesh resolution, mua/musp etc TBD |          |            |             |
 | COFFEE |                                                                                    |          |            |             |
 | 15:00  | Basic Parameter Recovery                                                           |          | 30 minutes | Lecture     |
-|        | Beer-Lambert, OD                                                                   |          |            |             |
-|        | SRS: Semi-infinite based on lsqcurve                                               |          |            |             |
-|        | Time Resolved: lsqcurve                                                            |          |            |             |
+|        | Beer-Lambert                                                                       |          |            |             |
+|        | Spatially Resolved Spectroscopy                                                    |          |            |             |
+|        | Time Resolved: curve fitting                                                       |          |            |             |
 | 15:30  | Basic Parameter Recovery: A hands-on study                                         |          | 90 minutes | Hands-on    |
 |        |                                                                                    |          |            |             |
 | Day 2  |                                                                                    |          |            |             |
