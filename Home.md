@@ -2,12 +2,12 @@
 Many thanks for registering your interest in the **Computational tools and models in diffuse optical tomography** which will be delivered on Monday 16th and Tuesday 17th of December 2024, at the University of Birmingham.
 
 ## Description
-The aim of this workshop is to cover the basics of light/tissue interaction as applied in Diffuse Optical Tomography and functional Near Infrared Spectroscopy. Specifically, we will concentrate on computational models of light propagation in tissue and explain the wide range of data-sciences as applied to parameter recovery and tomographic imaging. The workshop will also contain a set of hands-on activities to help attendees develop numerical modeling skills and parameter recovery algorithms.
+The aim of this workshop is to cover the basics of light/tissue interaction as applied in Diffuse Optical Tomography (DOT) and functional Near Infrared Spectroscopy (NIRS). Specifically, we will concentrate on computational models of light propagation in tissue and explain the wide range of data-sciences as applied to parameter recovery and tomographic imaging. The workshop will also contain a set of hands-on activities to help attendees develop numerical modeling skills and parameter recovery algorithms.
 
-## Target audience (?)
-This workshop is targeted at the research leaders who will develop TMS research in experimental psychology over the next 40 years: current PhD students, research assistants, postdocs & new PIs, loosely: Early Career Researchers (ECRs). The organisers will reach out to prospective attendees to encourage participation from ECRs at the grass roots of TMS research. More senior researchers (eg, established lecturers & professors) will also be able to attend if there is space.
+## Target audience
+This workshop is targeted at the researchers from a wide spectrum of experience and disciplines. Understanding that the development and utilization of DOT/NIRS is a multi-disciplinary field, in this workshop we will cover the basic physical sciences needed to maximise on the information being presented. Scientists, engineers, clinicians, technicians, or managers interested in developing and expanding their knowledge of diffuse optics and its applications with a view of either development and/or utilization of this technology in translational applications. Undergraduate training in engineering, science, or math and a basic knowledge of science is assumed. 
 
-The workshop is **limited to a maximum of 56 attendees**, including speakers & organisers. If more than 48 participants wish to attend, in accordance with our funders' criteria, we will prioritise those who are: a) EPS members, b) within the target audience, c) presenting a poster, d) from traditionally under-represented backgrounds or institutions, & e) who will attend the entire event. The application/registration form will allow you to volunteer this information to help us allocate places. Anonymised information about how we made any participant selection will be posted here.
+The workshop is currently **limited to a maximum of 20 attendees**, including speakers & organisers.
 
 ## Format (?)
 The meeting follows a non-traditional format, loosely described as a [**hackathon**](https://en.wikipedia.org/wiki/Hackathon):
