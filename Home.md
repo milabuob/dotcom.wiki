@@ -30,27 +30,21 @@ Over the workshop you will take part in 8 hackathon sessions, one on each of fou
 -->
 
 
-## Preparation and reading (?)
-To achieve the aims of the workshop - to reach consensus on the experimental psychology of TMS & to draft a consensus paper - you should prepare so that you can 'hit the ground running' when you arrive. Please do as much of the following before you arrive. Get in touch if you do not have free access to the readings.
+## Preparation and reading
+To achieve the aims of the workshop you should prepare so that you can 'hit the ground running' when you arrive. Please do as much of the following before you arrive. Get in touch if you do not have free access to the readings.
 
 **1. Background reading**:
-* TMS@40 - [Barker et al. (1985)](https://doi.org/10.1016/s0140-6736(85)92413-4)
-* Experimental design in TMS: [Bergmann & Hartwigsen (2021): "Inferring Causality..."](https://doi.org/10.1162/jocn_a_01591)
-* TMS-EEG collaboration: [T4TE](https://www.t4te.org/); [Bortoletto et al. (2023)](https://doi.org/10.1016/j.brs.2022.12.004)
-* Big TMS Data Collaboration: [single & paired-pulse TMS](https://doi.org/10.1016/j.clinph.2021.06.014); [Theta-burst TMS](https://doi.org/10.1016/j.brs.2020.07.018)
-* Open Science practices: [UK psychology](https://doi.org/10.1111/bjop.12700); [Teaching](https://doi.org/10.1098/rsos.221255); [Big team science](https://doi.org/10.1037/pha0000541); [FORRT](https://doi.org/10.1186/s13104-022-05944-1)
-* Reaching consensus: [WikiHowTo](https://www.wikihow.com/Reach-a-Consensus); [Guidance for developing reporting guidelines](https://doi.org/10.1371/journal.pmed.1000217); [Delphi Methods](https://en.wikipedia.org/wiki/Delphi_method)
+* A brief review on the history - [Ferrari and Quaresima (2012)](https://doi.org/10.1016/j.neuroimage.2012.03.049)
+* 
 
 **2. IT accounts / registrations**
-We have chosen three very useful &/or popular apps to use for this workshop. Github & google are essential to meet the aims of the workshop. WhatsApp is highly recommended to keep in touch. Eduroam connectivity is essential.
-* **GitHub**: all workshop materials will be provided & developed on GitHub. If you are reading this, you know where it is. To contribute, you will need a GitHub account (& two-factor authentication). [Sign up!](https://github.com/join). When you have signed up, request membership of TMSMultiLab ([email your GitHub username](mailto:npholmes@neurobiography.info))
-* **Google** documents: the paper will be drafted using google documents. This will work best if you have a google account [Sign up!](https://support.google.com/accounts/answer/27441?hl=en)
-* **WhatsApp**: live information about the workshop - including vital information during the day - will be broadcast on a WhatsApp group [Sign up!](https://www.whatsapp.com/coronavirus/get-started)
+We have chosen three very useful &/or popular apps to use for this workshop. Github & google are essential to meet the aims of the workshop. Eduroam connectivity is essential.
+* **GitHub**: all workshop materials will be provided & developed on GitHub. If you are reading this, you know where it is. To contribute, you will need a GitHub account (& two-factor authentication). [Sign up!](https://github.com/join).
 * **Eduroam**: essential for all your devices as mobile reception is not good at the venue. Your university should be subscribed [Sign up!](https://eduroam.org/)
 
 **3. IT hardware**
 To get the most from & contribute fully at the workshop, you will need:
-* A **laptop** or other portable device on which you can edit GitHub and Google documents
+* A **laptop** or other portable device on which you can edit GitHub and run Visual Studio or Juyter Notebook
 * A **smartphone** to receive WhatsApp communications
 <!--
 ## Code of conduct
