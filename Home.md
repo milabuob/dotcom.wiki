@@ -126,7 +126,7 @@ There are many hotels within city centre, which is a short 10 minute train ride 
 
 
 ## Costs & funding
-The workshop is free to attend. Lunch & non-alcoholic drinks will be provided during both days. You will need to pay for your own dinner & drinks at the social events (?). 
+The workshop is free to attend. Lunch & non-alcoholic drinks will be provided during both days. You will need to pay for your own dinner & drinks at the social events.
 
 The main workshop costs (invited speakers travel & accommodation, lunch & refreshments) are kindly being funded by the [Perception, Language, and Action Theme](https://www.birmingham.ac.uk/research/engineering-sciences/computer-science) and by [National Institute of Neurological Disorders and Stroke](https://www.ninds.nih.gov/), through NINDS U24NS136402.
 
