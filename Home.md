@@ -52,6 +52,16 @@ We have chosen three very useful &/or popular apps to use for this workshop. Git
 To get the most from & contribute fully at the workshop, you will need:
 * A **laptop** or other portable device on which you can edit GitHub and run Visual Studio or Juyter Notebook
 * A **smartphone** to receive WhatsApp communications
+
+**4. Software**
+* The latest version of NIRFAST is developed under Python. To download, please see https://github.com/milabuob/nirfaster-FF
+* Depending on your preference, you may with to also Download VSCode: https://code.visualstudio.com/
+* Download the Jupyter notebook extension for VSCode: launch your VS Code and type “jupyter notebook” in the extension search box. Select the first result (Jupyter) and click 'Install'.
+* To test, you can try running one of the supplied tutorials.
+
+
+We can help identify issues during one of the coffee/lunch breaks on Day 1.
+
 <!--
 ## Code of conduct
 We have adopted the code of conduct used by the [UK Sensorimotor24](https://www.uksensorimotor2024.co.uk/code-of-conduct-1) meeting in Cambridge 2024. The [code is reproduced here](https://github.com/TMSMultiLab/TMSMultiLab/wiki/CodeOfConduct).
@@ -59,7 +69,7 @@ We have adopted the code of conduct used by the [UK Sensorimotor24](https://www.
 ## Venues
 A map of the workshop venues (Lecture theatre, Atrium, Hackathon spaces, Laboratory) will appear here when confirmed.
 -->
-## Draft programme (?)
+## Draft programme
 
 | Day 1  |                                                                                    |          |            |             |
 |--------|------------------------------------------------------------------------------------|----------|------------|-------------|
