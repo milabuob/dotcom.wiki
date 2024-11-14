@@ -37,7 +37,8 @@ To achieve the aims of the workshop you should prepare so that you can 'hit the 
 * A brief review on the history - [Ferrari and Quaresima 2012](https://doi.org/10.1016/j.neuroimage.2012.03.049)
 * NIRFAST - [Dehghani et al 2008](https://doi.org/10.1002/cnm.1162)
 * The Bible - [Arridge 1999](https://iopscience.iop.org/article/10.1088/0266-5611/15/2/022)
-* Papers on applications of DOT/fNIRS
+
+Papers on applications of DOT/fNIRS
 * fNIRS Assessment - [Ono et al 2015](https://iopscience.iop.org/article/10.1088/1741-2560/12/6/066004)
 
 **2. IT accounts / registrations**
