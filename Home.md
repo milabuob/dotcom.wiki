@@ -34,12 +34,14 @@ Over the workshop you will take part in 8 hackathon sessions, one on each of fou
 To achieve the aims of the workshop you should prepare so that you can 'hit the ground running' when you arrive. Please do as much of the following before you arrive. Get in touch if you do not have free access to the readings.
 
 **1. Background reading**:
-* A brief review on the history - [Ferrari and Quaresima 2012](https://doi.org/10.1016/j.neuroimage.2012.03.049)
+* A brief review on the history of NIRS - [Ferrari and Quaresima 2012](https://doi.org/10.1016/j.neuroimage.2012.03.049)
 * NIRFAST - [Dehghani et al 2008](https://doi.org/10.1002/cnm.1162)
 * The Bible - [Arridge 1999](https://iopscience.iop.org/article/10.1088/0266-5611/15/2/022)
 
 Papers on applications of DOT/fNIRS
 * fNIRS Assessment - [Ono et al 2015](https://iopscience.iop.org/article/10.1088/1741-2560/12/6/066004)
+* High-Density DOT and Brain mapping - [Eggebrecht et al 2014](https://doi.org/10.1038/nphoton.2014.107)
+* DOT of Brain Activation - [Joseph et al 2006](https://doi.org/10.1364/AO.45.008142) 
 
 **2. IT accounts / registrations**
 We have chosen three very useful &/or popular apps to use for this workshop. Github & google are essential to meet the aims of the workshop. Eduroam connectivity is essential.
