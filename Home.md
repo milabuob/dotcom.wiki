@@ -35,6 +35,7 @@ To achieve the aims of the workshop you should prepare so that you can 'hit the 
 
 **1. Background reading**:
 * A brief review on the history of NIRS - [Ferrari and Quaresima 2012](https://doi.org/10.1016/j.neuroimage.2012.03.049)
+* Fun with Light - [Yodh & Boas 2003](https://tinyurl.com/fun-light)
 * NIRFAST - [Dehghani et al 2008](https://doi.org/10.1002/cnm.1162)
 * The Bible - [Arridge 1999](https://iopscience.iop.org/article/10.1088/0266-5611/15/2/022)
 * Of Mice and Men - [Hillman 2007](https://doi.org/10.1117/1.2789693)
