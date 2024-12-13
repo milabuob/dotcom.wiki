@@ -59,6 +59,7 @@ To get the most from & contribute fully at the workshop, you will need:
 
 **4. Software**
 * The latest version of NIRFAST is developed under Python. To download, please see https://github.com/milabuob/nirfaster-FF
+* The tutorial files `tutorials-workshop.zip` from the `Code` tab of this repository. 
 * Depending on your preference, you may with to also Download VSCode: https://code.visualstudio.com/
 * Download the Jupyter notebook extension for VSCode: launch your VS Code and type “jupyter notebook” in the extension search box. Select the first result (Jupyter) and click 'Install'.
 * To test, you can try running one of the supplied tutorials.
