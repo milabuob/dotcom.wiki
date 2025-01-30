@@ -46,6 +46,7 @@ Papers on applications of DOT/fNIRS
 * fNIRS Assessment - [Ono et al 2015](https://iopscience.iop.org/article/10.1088/1741-2560/12/6/066004)
 * High-Density DOT and Brain mapping - [Eggebrecht et al 2014](https://doi.org/10.1038/nphoton.2014.107)
 * DOT of Brain Activation - [Joseph et al 2006](https://doi.org/10.1364/AO.45.008142) 
+* To BIDS or not to BIDS - [Luke et al 2025](https://www.nature.com/articles/s41597-024-04136-9)
 
 **2. IT accounts / registrations**
 We have chosen three very useful &/or popular apps to use for this workshop. Github & google are essential to meet the aims of the workshop. Eduroam connectivity is essential.
